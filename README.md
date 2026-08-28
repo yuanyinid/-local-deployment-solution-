@@ -1,0 +1,5 @@
+我需要本地化部署请各位大咖指导.(I need an on-premises deployment solution. I would appreciate guidance from the experts here. The requirements are:)
+1.用RSIC-V芯片(Based on RISC-V chips)
+2.低成本. (Low cost)
+3.简单好操作，(Simple and easy to operate)
+4.云端模型+本地模型+边缘计算。(A hybrid architecture combining cloud models, local models, and edge computing)
